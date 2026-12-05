@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# Environment & Secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+
+# Logs & Debug
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test coverage & Playwright artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Local Docker & Database volumes
+infra/docker/data/
+*.sql.gz
+*.dump
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
